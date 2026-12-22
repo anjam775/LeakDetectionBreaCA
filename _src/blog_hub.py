@@ -9,12 +9,12 @@ CATEGORIES = [
       ("slab-leak-repair-cost", "What drives slab leak repair cost, a credited national average and how to compare bids."),
       ("slab-leak-repair-options", "How to choose between a reroute, epoxy lining, a spot repair and a repipe.")]),
     ("Finding hidden leaks", "How professionals find leaks, and the checks you can do first.",
-     [("how-leak-detection-works", "Acoustic listening, thermal imaging, tracer gas and pressure tests explained."),
+     [("how-does-leak-detection-work", "Acoustic listening, thermal imaging, tracer gas and pressure tests explained."),
       ("how-to-check-water-meter-for-leak", "A step-by-step meter test for Brea homes with a high water bill."),
-      ("copper-pinhole-leaks-orange-county", "Why copper pipes develop pinhole leaks and when repiping makes sense.")]),
+      ("copper-pipe-pinhole-leaks", "Why copper pipes develop pinhole leaks and when repiping makes sense.")]),
     ("Yard and pool leaks", "Outdoor leaks that hide underground or in the pool.",
-     [("pool-losing-water-evaporation-or-leak", "The bucket test and other ways to tell evaporation from a pool leak."),
-      ("find-sprinkler-line-leak", "How to track down a broken sprinkler line, leaking valve or drip leak.")]),
+     [("pool-losing-water", "The bucket test and other ways to tell evaporation from a pool leak."),
+      ("sprinkler-line-leak", "How to track down a broken sprinkler line, leaking valve or drip leak.")]),
 ]
 
 

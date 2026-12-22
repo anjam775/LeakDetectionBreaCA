@@ -18,6 +18,7 @@ import glossary  # noqa: E402
 import blog_hub  # noqa: E402
 import blog_render  # noqa: E402
 from posts_a import POSTS_A  # noqa: E402
+from posts_b import POSTS_B  # noqa: E402
 from locations_a import LOCATIONS_A  # noqa: E402
 from locations_b import LOCATIONS_B  # noqa: E402
 from services_a import SERVICES_A  # noqa: E402
@@ -59,7 +60,7 @@ def main():
         d["h_body"], n = glossary.autolink(d["h_body"])
         total_links += n
     posts = []
-    for p in POSTS_A:
+    for p in POSTS_A + POSTS_B:
         d, wc = blog_render.render(p)
         d["h_body"], n = glossary.autolink(d["h_body"])
         total_links += n

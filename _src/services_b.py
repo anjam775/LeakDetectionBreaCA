@@ -28,7 +28,7 @@ dict(
          ["Repeat slab leaks", "Aging pipe under the floor", "A reroute or repipe stops the cycle"],
          ["House built in the 1950s–1970s", "Original pipe may be 50+ years old", "Many Brea homes fall in this range"],
          ["Planned remodel", "Walls are already open", "A good time to replace pipe"]],
-   after='<p>Not every home with one leak needs a repipe. The provider should show you the condition of the pipe that was removed during a repair. Read <a href="/blog/copper-pinhole-leaks-orange-county/">why copper pipes get pinhole leaks in Orange County</a>.</p>'),
+   after='<p>Not every home with one leak needs a repipe. The provider should show you the condition of the pipe that was removed during a repair. Read <a href="/blog/copper-pipe-pinhole-leaks/">why copper pipes get pinhole leaks in Orange County</a>.</p>'),
  process=[("Inspect and plan", "The provider checks pipe material and condition, counts fixtures and plans routes through the attic, walls and crawl spaces"),
           ("Choose materials", "You compare PEX and copper, and decide on whole-house or partial scope"),
           ("Protect the home", "Floors, furniture and work areas are covered, and water is shut off"),
@@ -87,7 +87,7 @@ dict(
  entity=("Plumbing", "https://en.wikipedia.org/wiki/Plumbing"),
  mentions=[("Cross-linked polyethylene", "https://en.wikipedia.org/wiki/Cross-linked_polyethylene"), ("Copper tubing", "https://en.wikipedia.org/wiki/Copper_tubing"), ("Galvanization", "https://en.wikipedia.org/wiki/Galvanization")],
  related=["slab-leak-repair", "hidden-water-leak-detection", "slab-leak-detection"],
- guides=["slab-leak-repair-options", "copper-pinhole-leaks-orange-county", "slab-leak-repair-cost"],
+ guides=["slab-leak-repair-options", "copper-pipe-pinhole-leaks", "slab-leak-repair-cost"],
 ),
 # ------------------------------------------------------------------ POOL
 dict(
@@ -116,7 +116,7 @@ dict(
          ["Equipment pad", "Wet ground around the pump or filter", "Repair seals, unions or valves"],
          ["Spa spillover or spa lines", "Spa level drops separately", "Test spa lines on their own"],
          ["Autofill valve", "Pool stays full but the bill rises", "Shut off autofill during testing"]],
-   after='<p>If the loss is worse with the pump running, the leak is often on the pressure (return) side. If it is worse with the pump off, suction lines or the shell are more likely. See <a href="/blog/pool-losing-water-evaporation-or-leak/">pool losing water: evaporation or a leak?</a></p>'),
+   after='<p>If the loss is worse with the pump running, the leak is often on the pressure (return) side. If it is worse with the pump off, suction lines or the shell are more likely. See <a href="/blog/pool-losing-water/">pool losing water: evaporation or a leak?</a></p>'),
  process=[("Rule out evaporation", "A bucket test on the pool step compares the pool's loss with the bucket's over a day or more"),
           ("Check the equipment", "The pad is inspected for drips at the pump, filter, heater, valves and unions"),
           ("Dye test the shell", "Dye released near fittings, lights and cracks shows where water is pulled out"),
@@ -172,7 +172,7 @@ dict(
  entity=("Swimming pool", "https://en.wikipedia.org/wiki/Swimming_pool"),
  mentions=[("Hot tub", "https://en.wikipedia.org/wiki/Hot_tub"), ("Leak detection", "https://en.wikipedia.org/wiki/Leak_detection")],
  related=["irrigation-leak-detection", "water-bill-leak-detection", "water-line-leak-repair"],
- guides=["pool-losing-water-evaporation-or-leak", "how-leak-detection-works", "how-to-check-water-meter-for-leak"],
+ guides=["pool-losing-water", "how-does-leak-detection-work", "how-to-check-water-meter-for-leak"],
 ),
 # ------------------------------------------------------------------ IRRIGATION
 dict(
@@ -207,7 +207,7 @@ dict(
           ("Test the mainline", "The mainline is isolated and pressure-tested"),
           ("Pinpoint", "Listening equipment and line tracing locate buried leaks"),
           ("Mark and plan", "Leaks are marked, with repair options and notes on the schedule")],
- process_after='<p>Want to try first? Read <a href="/blog/find-sprinkler-line-leak/">how to find a sprinkler line leak</a>.</p>',
+ process_after='<p>Want to try first? Read <a href="/blog/sprinkler-line-leak/">how to find a sprinkler line leak</a>.</p>',
  cta1=("Soggy yard or a hissing valve box?", "Call to reach a local irrigation leak detection provider in Brea."),
  gaps=[
   ("Mainline vs. lateral leaks", """<p>A mainline leak is the costly kind, because the mainline stays pressurized all day. If your meter moves with the controller off and the house shut off, the irrigation mainline or a valve is a prime suspect. A lateral leak happens only while a zone waters, so it wastes less but can still flood beds, wash out slopes and kill plants that get too much water.</p>"""),
@@ -253,7 +253,7 @@ dict(
  entity=("Irrigation sprinkler", "https://en.wikipedia.org/wiki/Irrigation_sprinkler"),
  mentions=[("Drip irrigation", "https://en.wikipedia.org/wiki/Drip_irrigation"), ("Backflow prevention device", "https://en.wikipedia.org/wiki/Backflow_prevention_device")],
  related=["water-bill-leak-detection", "water-line-leak-repair", "pool-leak-detection"],
- guides=["find-sprinkler-line-leak", "how-to-check-water-meter-for-leak", "how-leak-detection-works"],
+ guides=["sprinkler-line-leak", "how-to-check-water-meter-for-leak", "how-does-leak-detection-work"],
 ),
 # ------------------------------------------------------------------ SEWER
 dict(
@@ -335,6 +335,6 @@ dict(
  entity=("Sanitary sewer", "https://en.wikipedia.org/wiki/Sanitary_sewer"),
  mentions=[("Cured-in-place pipe", "https://en.wikipedia.org/wiki/Cured-in-place_pipe"), ("Pipe bursting", "https://en.wikipedia.org/wiki/Pipe_bursting"), ("Sanitary sewer overflow", "https://en.wikipedia.org/wiki/Sanitary_sewer_overflow")],
  related=["slab-leak-detection", "water-line-leak-repair", "hidden-water-leak-detection"],
- guides=["how-leak-detection-works", "what-is-a-slab-leak", "slab-leak-repair-cost"],
+ guides=["how-does-leak-detection-work", "what-is-a-slab-leak", "slab-leak-repair-cost"],
 ),
 ]

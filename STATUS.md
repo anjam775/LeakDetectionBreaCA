@@ -1,23 +1,22 @@
 # Brea Leak Pros: Status
 
-**Last updated:** 2026-12-21 (after Build 4B)
+**Last updated:** 2026-12-21 (after Build 4C)
 **Full step-by-step history:** [RECORD_REGISTER.md](RECORD_REGISTER.md)
 
 ## Previous step
-**Build 4B: blog posts 1–5** (commit 5b82d71)
-- What Is a Slab Leak? (2,205 words), Hot Water Slab Leak (1,290), Slab Leak Insurance in California (1,279), Slab Leak Repair Cost (1,445), Slab Leak Repair Options (1,332)
-- Source-driven corrections applied site-wide (EPA figure, Brea's two water suppliers, City's free leak detection)
-- Audit: 0 issues
+**Build 4C: blog posts 6–10** (commit BUILD4C)
+- How Does Leak Detection Work? (2,177 words), How to Check Your Water Meter for a Leak (1,364), What Causes Pinhole Leaks in Copper Pipes? (1,242), Pool Losing Water? (1,170), Sprinkler Line Leak (1,185)
+- Audit: 0 issues. **Every page in the plan is built and every internal link resolves.**
 
 ## Current step
-Waiting for the go-ahead on **Build 4C**.
+Waiting for the go-ahead on the **final audit**.
 
 ## Coming steps
 | Order | Step | Scope |
 |---|---|---|
-| 1 | **Build 4C** (next) | Blog posts 6–10: How leak detection works; How to check your water meter for a leak; Copper pinhole leaks in Orange County; Pool losing water: evaporation or a leak?; How to find a sprinkler line leak |
-| 2 | Final audit | 0 broken links, 0 orphans, click depth ≤ 2, in-text inbound links, all checks clean |
-| 3 | Launch | Real phone swapped in, Cloudflare Pages (output dir `public`), Search Console, Bing, analytics |
+| 1 | **Final audit** (next) | Full-site crawl: 0 broken links, 0 orphans, click depth ≤ 2, ≥ 3 in-text inbound links per service / location / post, varied anchors, schema validation, performance budget (HTML < 100 KB, images < 200 KB, JS ≤ 10 KB), Lighthouse-style checks |
+| 2 | Launch prep | Real phone swapped in, owner name on legal pages, LeadSmart recording notice confirmed |
+| 3 | Launch | Cloudflare Pages (output dir `public`), domain connect, Search Console, Bing, analytics |
 
 ## Overall progress
 | Area | Done | Total |
@@ -26,7 +25,7 @@ Waiting for the go-ahead on **Build 4C**.
 | Service pages | 9 | 9 |
 | Location pages | 9 | 9 |
 | Glossary | 1 | 1 |
-| Blog posts | 5 | 10 |
+| Blog posts | 10 | 10 |
 
 ## Build summaries
 **Build 1** (30a0a54): home (2,388 words), services hub, About, Contact, Disclaimer, Editorial policy, Privacy, Terms, Accessibility, 404; Organization / WebSite / HomeAndConstructionBusiness / WebPage / FAQPage / BreadcrumbList schema; robots, sitemap (built pages only), _headers (security headers, CSP, noindex on *.pages.dev), _redirects, manifest, icons, social image.
@@ -43,6 +42,8 @@ Waiting for the go-ahead on **Build 4C**.
 
 **Build 4B** (5b82d71): 5 slab-leak posts per the Blog Post Criteria doc, each with a SERP brief, branded featured image, short answer, money-page link, Brea section, FAQs, sources and full article schema.
 
+**Build 4C** (BUILD4C): 5 posts on finding leaks, copper pinholes, pools and sprinklers, completing the 10-post blog map.
+
 ## Open items (owner)
 - Real phone number. Swap `PHONE_DISPLAY` and `PHONE_TEL` in `_src/common.py`; the placeholder is (800) 555-0199.
 - Owner name for the legal pages (they name the brand only until provided).
@@ -51,7 +52,7 @@ Waiting for the go-ahead on **Build 4C**.
 - Photos: illustrations only for now. Real job photos are parked until they exist.
 
 ## Known, expected gaps until later builds
-- Links to the 5 remaining blog posts return 404 until Build 4C ships. Deploying a preview is fine now; **hold public launch until Build 4 and the final audit.**
+- None. All planned pages are built; preview deploys are safe. Hold public launch until the final audit and the real phone number. Deploying a preview is fine now; **hold public launch until Build 4 and the final audit.**
 
 ## How to build and deploy
 - Build: `python3 _src/build.py` writes the site to `/public`. Audit: `python3 _src/audit.py`.

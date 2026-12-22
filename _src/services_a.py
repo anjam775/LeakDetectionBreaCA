@@ -50,7 +50,7 @@ dict(
           ("Listen and scan", "Ground microphones pick out the sound of escaping water, and thermal cameras look for warm patterns on hot lines"),
           ("Use tracer gas if needed", "For quiet or tiny leaks, a hydrogen and nitrogen mix is pushed into the drained line and a sensor finds where it surfaces"),
           ("Mark and report", "The spot is marked on the floor, and you get the findings with repair options to compare")],
- process_after='<p>See the <a href="/blog/how-leak-detection-works/">guide to how leak detection works</a> for more on each tool.</p>',
+ process_after='<p>See the <a href="/blog/how-does-leak-detection-work/">guide to how leak detection works</a> for more on each tool.</p>',
  cta1=("Floor feels warm or the meter keeps spinning?", "Call to reach a local slab leak detection provider in Brea."),
  gaps=[
   ("Detection equipment, explained", """<div class="tablewrap"><table><thead><tr><th scope="col">Tool</th><th scope="col">What it does</th><th scope="col">Limits</th></tr></thead><tbody>
@@ -103,7 +103,7 @@ dict(
  entity=("Leak detection", "https://en.wikipedia.org/wiki/Leak_detection"),
  mentions=[("Concrete slab", "https://en.wikipedia.org/wiki/Concrete_slab"), ("Thermography", "https://en.wikipedia.org/wiki/Thermography")],
  related=["slab-leak-repair", "hidden-water-leak-detection", "repiping"],
- guides=["what-is-a-slab-leak", "hot-water-slab-leak-signs", "how-leak-detection-works"],
+ guides=["what-is-a-slab-leak", "hot-water-slab-leak-signs", "how-does-leak-detection-work"],
 ),
 # ------------------------------------------------------------------ SLAB LEAK REPAIR
 dict(
@@ -257,7 +257,7 @@ dict(
  entity=("Leak detection", "https://en.wikipedia.org/wiki/Leak_detection"),
  mentions=[("Thermography", "https://en.wikipedia.org/wiki/Thermography"), ("Drywall", "https://en.wikipedia.org/wiki/Drywall")],
  related=["slab-leak-detection", "water-bill-leak-detection", "repiping"],
- guides=["how-leak-detection-works", "copper-pinhole-leaks-orange-county", "what-is-a-slab-leak"],
+ guides=["how-does-leak-detection-work", "copper-pipe-pinhole-leaks", "what-is-a-slab-leak"],
 ),
 # ------------------------------------------------------------------ WATER BILL LEAK DETECTION
 dict(
@@ -335,7 +335,7 @@ dict(
  entity=("Water meter", "https://en.wikipedia.org/wiki/Water_metering"),
  mentions=[("Leak detection", "https://en.wikipedia.org/wiki/Leak_detection"), ("Irrigation sprinkler", "https://en.wikipedia.org/wiki/Irrigation_sprinkler")],
  related=["slab-leak-detection", "water-line-leak-repair", "irrigation-leak-detection"],
- guides=["how-to-check-water-meter-for-leak", "find-sprinkler-line-leak", "what-is-a-slab-leak"],
+ guides=["how-to-check-water-meter-for-leak", "sprinkler-line-leak", "what-is-a-slab-leak"],
 ),
 # ------------------------------------------------------------------ WATER LINE LEAK REPAIR
 dict(
@@ -411,6 +411,6 @@ dict(
  entity=("Water supply network", "https://en.wikipedia.org/wiki/Water_supply_network"),
  mentions=[("Pressure regulator", "https://en.wikipedia.org/wiki/Pressure_regulator"), ("Trenchless technology", "https://en.wikipedia.org/wiki/Trenchless_technology")],
  related=["water-bill-leak-detection", "irrigation-leak-detection", "slab-leak-detection"],
- guides=["how-to-check-water-meter-for-leak", "how-leak-detection-works", "find-sprinkler-line-leak"],
+ guides=["how-to-check-water-meter-for-leak", "how-does-leak-detection-work", "sprinkler-line-leak"],
 ),
 ]

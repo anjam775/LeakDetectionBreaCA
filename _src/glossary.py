@@ -12,7 +12,7 @@ TERMS = [
  ("Backflow preventer", "An assembly that stops water from flowing backward from an irrigation or other system into the public water supply.", S + "irrigation-leak-detection/"),
  ("Belly", "A sagging section of sewer pipe where water and waste collect instead of flowing downhill.", S + "sewer-line-leak-detection/"),
  ("Borescope", "A small camera on a flexible tube that is pushed through a tiny hole to look inside a wall or ceiling.", S + "hidden-water-leak-detection/"),
- ("Bucket test", "A simple pool test that compares the pool's water loss with a bucket of pool water on the step to tell evaporation from a leak.", S + "pool-leak-detection/"),
+ ("Bucket test", "A simple pool test that compares the pool's water loss with a bucket of pool water on the step to tell evaporation from a leak.", "/blog/pool-losing-water/"),
  ("Cast iron pipe", "Heavy metal drain and sewer pipe common in mid-century homes; it can corrode, scale and crack with age.", S + "sewer-line-leak-detection/"),
  ("Cleanout", "A capped opening in a drain or sewer line that gives access for clearing clogs and running a camera.", S + "sewer-line-leak-detection/"),
  ("Copper pipe", "Metal water supply pipe used in most homes from the 1950s to the 2000s; it lasts decades but can develop pinhole leaks.", S + "repiping/"),
@@ -27,7 +27,7 @@ TERMS = [
  ("Electronic line locator", "A tool that traces the path of a buried or under-slab pipe so the leak search and any opening stay small.", S + "water-line-leak-repair/"),
  ("Epoxy pipe lining", "A repair that cleans the inside of a pipe and coats it with epoxy to seal small leaks without removing the pipe.", S + "slab-leak-repair/"),
  ("Expansion tank", "A small tank on the water heater that absorbs pressure as water heats, protecting pipes and valves.", S + "repiping/"),
- ("Flow indicator", "The small triangle, star or dial on a water meter that spins when any water is flowing.", S + "water-bill-leak-detection/"),
+ ("Flow indicator", "The small triangle, star or dial on a water meter that spins when any water is flowing.", "/blog/how-to-check-water-meter-for-leak/"),
  ("Galvanized pipe", "Steel pipe coated with zinc, common in older homes; it rusts from the inside, lowering pressure and causing leaks.", S + "repiping/"),
  ("Ground microphone", "A sensitive listening device placed on the floor or ground to detect the sound of a leak below.", S + "slab-leak-detection/"),
  ("Hot water slab leak", "A leak on a hot water line under the slab; it often makes part of the floor feel warm.", S + "slab-leak-detection/"),
@@ -43,6 +43,7 @@ TERMS = [
  ("P-trap", "The U-shaped drain pipe under a sink that holds water to block sewer gas.", S + "hidden-water-leak-detection/"),
  ("PEX", "Cross-linked polyethylene, a flexible plastic pipe widely used for repipes and reroutes.", S + "repiping/"),
  ("Pinhole leak", "A tiny hole that wears through a copper pipe wall, usually from the inside out.", S + "repiping/"),
+ ("Pitting corrosion", "Localized corrosion that eats small, deep pits into a pipe wall instead of wearing it evenly; the usual cause of copper pinhole leaks.", "/blog/copper-pipe-pinhole-leaks/"),
  ("Pipe bursting", "A trenchless method that pulls a new pipe through an old one while breaking the old pipe outward.", S + "sewer-line-leak-detection/"),
  ("Pressure regulating valve", "A valve where the water line enters the house that lowers street pressure to a safe level for the plumbing.", S + "water-line-leak-repair/"),
  ("Pressure test", "Closing off a water line and pressurizing it to see whether it holds pressure or leaks.", S + "slab-leak-detection/"),
@@ -59,7 +60,7 @@ TERMS = [
  ("Suction line", "Pool plumbing that carries water from the skimmers and main drain to the pump.", S + "pool-leak-detection/"),
  ("Supply line", "Any pipe that carries pressurized drinking water to fixtures, as opposed to drain lines.", S + "hidden-water-leak-detection/"),
  ("Thermal imaging", "Using an infrared camera to see temperature differences, such as heat from a hot water leak or cool spots from wet drywall.", S + "hidden-water-leak-detection/"),
- ("Tracer gas", "A safe hydrogen and nitrogen mix pushed into a drained pipe; a sensor finds where it escapes to locate small leaks.", S + "slab-leak-detection/"),
+ ("Tracer gas", "A safe hydrogen and nitrogen mix pushed into a drained pipe; a sensor finds where it escapes to locate small leaks.", "/blog/how-does-leak-detection-work/"),
  ("Trenchless repair", "Fixing or replacing an underground pipe without digging a trench along its whole length.", S + "water-line-leak-repair/"),
  ("Type L copper", "Copper pipe with a thicker wall than Type M, often used for repipes.", S + "repiping/"),
  ("Type M copper", "Thinner-wall copper pipe common in many older tract homes.", S + "repiping/"),
@@ -89,7 +90,7 @@ def page():
             body.append(f'<h2 id="letter-{L.lower()}">{L}</h2><dl class="gloss">')
             cur = L
         name = SVC_NAME.get(link.strip("/").split("/")[-1]) if link.startswith("/services/") and link != "/services/" else None
-        label = f"{name} in Brea" if name else ("leak detection in Brea, CA" if link == "/" else "leak detection services")
+        label = f"{name} in Brea" if name else ("leak detection in Brea, CA" if link == "/" else (BLOG[link.strip('/').split('/')[-1]] if link.startswith('/blog/') else "leak detection services"))
         body.append(f'<dt id="{slugify(t)}">{esc(t)}</dt><dd>{esc(d)} <a href="{link}">Related: {esc(label)}</a></dd>')
     body.append("</dl>")
     inner = f"""<p class="lead">Plain-English definitions of the leak detection and plumbing terms used across this site. Each term links to the page where it matters most.</p>

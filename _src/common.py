@@ -327,11 +327,11 @@ BLOG = {
     "slab-leak-repair-cost": "Slab leak repair cost: what drives the price",
     "how-to-check-water-meter-for-leak": "How to check your water meter for a leak",
     "slab-leak-repair-options": "Slab leak repair options: reroute, epoxy lining or repipe",
-    "copper-pinhole-leaks-orange-county": "Why copper pipes get pinhole leaks in Orange County",
-    "how-leak-detection-works": "How professional leak detection works: acoustic, thermal and tracer gas",
+    "copper-pipe-pinhole-leaks": "What causes pinhole leaks in copper pipes?",
+    "how-does-leak-detection-work": "How does leak detection work? Acoustic, thermal and tracer gas",
     "hot-water-slab-leak-signs": "Hot water slab leak warning signs",
-    "pool-losing-water-evaporation-or-leak": "Pool losing water: evaporation or a leak?",
-    "find-sprinkler-line-leak": "How to find a sprinkler line leak",
+    "pool-losing-water": "Pool losing water: evaporation or a leak?",
+    "sprinkler-line-leak": "Sprinkler line leak: how to find and fix it",
 }
 SVC_NAME = {s: n for s, n, _ in SERVICES}
 LOC_NAME = {s: n for s, n, _ in LOCATIONS}
