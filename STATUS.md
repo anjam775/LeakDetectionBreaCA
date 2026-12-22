@@ -1,22 +1,32 @@
 # Brea Leak Pros: Status
 
-**Last updated:** 2026-12-21 (after Build 4C)
+**Last updated:** 2026-12-21 (after the final audit)
 **Full step-by-step history:** [RECORD_REGISTER.md](RECORD_REGISTER.md)
 
 ## Previous step
-**Build 4C: blog posts 6–10** (commit fa3bb41)
-- How Does Leak Detection Work? (2,177 words), How to Check Your Water Meter for a Leak (1,364), What Causes Pinhole Leaks in Copper Pipes? (1,242), Pool Losing Water? (1,170), Sprinkler Line Leak (1,185)
-- Audit: 0 issues. **Every page in the plan is built and every internal link resolves.**
+**Final audit** (commit FINALA): **0 issues.** Fixed one under-linked post and a layout-shift problem (CSS now inlined; CLS 0 on every page).
+
+| Check | Result |
+|---|---|
+| Pages | 41 HTML (40 indexable + 404) |
+| Broken links / anchors / orphans | 0 / 0 / 0 |
+| Max click depth from home | 2 |
+| In-text inbound links (services, locations, posts) | 3+ on every page |
+| Anchor variety (posts) | 2+ phrases on every post; 0 generic anchors |
+| Schema | All valid; no dangling @ids; no ratings, address, geo or hours |
+| Size budgets | Largest HTML 50 KB; JS 0.2 KB; all images < 200 KB |
+| Browser | 360 / 768 / 1280 px: no overflow, 0 console errors, CLS 0, LCP < 100 ms (local) |
+| Sitemap / robots | Matches all 40 indexable pages; Sitemap line present |
 
 ## Current step
-Waiting for the go-ahead on the **final audit**.
+**Ready for launch prep.** The site is complete; waiting on the owner items below.
 
 ## Coming steps
 | Order | Step | Scope |
 |---|---|---|
-| 1 | **Final audit** (next) | Full-site crawl: 0 broken links, 0 orphans, click depth ≤ 2, ≥ 3 in-text inbound links per service / location / post, varied anchors, schema validation, performance budget (HTML < 100 KB, images < 200 KB, JS ≤ 10 KB), Lighthouse-style checks |
-| 2 | Launch prep | Real phone swapped in, owner name on legal pages, LeadSmart recording notice confirmed |
-| 3 | Launch | Cloudflare Pages (output dir `public`), domain connect, Search Console, Bing, analytics |
+| 1 | **Launch prep** (next) | Swap in the real phone number; owner name on legal pages; confirm the LeadSmart call flow announces recording; rebuild and re-run both audits |
+| 2 | Deploy | Cloudflare Pages: connect repo, no build command, output dir `public`; add leakdetectionbreaca.us as the custom domain (DNS at Spaceship) |
+| 3 | Post-launch | Google Search Console + Bing Webmaster Tools (submit sitemap), analytics, run live Lighthouse, check the *.pages.dev noindex header, 60-day Semrush position check |
 
 ## Overall progress
 | Area | Done | Total |
@@ -52,8 +62,8 @@ Waiting for the go-ahead on the **final audit**.
 - Photos: illustrations only for now. Real job photos are parked until they exist.
 
 ## Known, expected gaps until later builds
-- None. All planned pages are built; preview deploys are safe. Hold public launch until the final audit and the real phone number. Deploying a preview is fine now; **hold public launch until Build 4 and the final audit.**
+- None. All pages are built and audited. Preview deploys are safe; hold public launch only for the real phone number. Deploying a preview is fine now; **hold public launch until Build 4 and the final audit.**
 
 ## How to build and deploy
-- Build: `python3 _src/build.py` writes the site to `/public`. Audit: `python3 _src/audit.py`.
+- Build: `python3 _src/build.py` writes the site to `/public`. Audits: `python3 _src/audit.py` (page rules) and `python3 _src/final_audit.py` (site-wide).
 - Cloudflare Pages: connect the repo, leave the build command empty, set the build output directory to `public`.

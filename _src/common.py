@@ -58,6 +58,11 @@ DISCLOSURE = (
 )
 
 ORG_ID = f"{DOMAIN}/#organization"
+
+
+def _site_css():
+    from assets import SITE_CSS
+    return " ".join(SITE_CSS.split())
 SITE_ID = f"{DOMAIN}/#website"
 BIZ_ID = f"{DOMAIN}/#business"
 
@@ -184,6 +189,7 @@ def page(*, url, title, description, h_body, schema_nodes, trail=None, robots="i
          og_type="website", og_image=None, extra_head=""):
     """Return a complete HTML document."""
     canonical = DOMAIN + url
+    SITE_CSS_MIN = _site_css()
     graph = [n for n in schema_nodes if n]
     bc = breadcrumb_schema(trail, url) if trail else None
     if bc:
@@ -217,9 +223,7 @@ def page(*, url, title, description, h_body, schema_nodes, trail=None, robots="i
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<style>{CRITICAL_CSS.strip()}</style>
-<link rel="stylesheet" href="/assets/site.css" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="/assets/site.css"></noscript>
+<style>{CRITICAL_CSS.strip()} {SITE_CSS_MIN}</style>
 <script type="application/ld+json">{ld}</script>
 </head>
 <body>
