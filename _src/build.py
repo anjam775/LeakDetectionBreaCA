@@ -15,6 +15,7 @@ import assets  # noqa: E402
 import services_render  # noqa: E402
 import locations  # noqa: E402
 from locations_a import LOCATIONS_A  # noqa: E402
+from locations_b import LOCATIONS_B  # noqa: E402
 from services_a import SERVICES_A  # noqa: E402
 from services_a_extra import EXTRA  # noqa: E402
 from services_b import SERVICES_B  # noqa: E402
@@ -48,7 +49,7 @@ def main():
 
     home = dict(url=pages_home.URL, title=pages_home.TITLE, description=pages_home.DESC,
                 h_body=pages_home.body(), schema_nodes=pages_home.schema(), trail=None)
-    for d in [home] + [fn() for fn in pages_support.ALL] + [services_render.render(x) for x in SERVICES_A + SERVICES_B] + [locations.hub()] + [locations.render(x) for x in LOCATIONS_A]:
+    for d in [home] + [fn() for fn in pages_support.ALL] + [services_render.render(x) for x in SERVICES_A + SERVICES_B] + [locations.hub()] + [locations.render(x) for x in LOCATIONS_A + LOCATIONS_B]:
         write(out_path(d["url"]), page(**d))
         if d.get("robots", "index,follow").startswith("index"):
             built.append(d["url"])

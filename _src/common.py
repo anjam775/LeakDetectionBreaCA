@@ -46,7 +46,7 @@ LOCATIONS = [
     ("yorba-linda", "Yorba Linda", "92886, 92887"),
     ("la-habra", "La Habra", "90631"),
     ("placentia", "Placentia", "92870"),
-    ("diamond-bar", "Diamond Bar", "91765"),
+    ("diamond-bar", "Diamond Bar", "91765, 91789"),
 ]
 
 DISCLOSURE = (

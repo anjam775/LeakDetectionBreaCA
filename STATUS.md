@@ -1,22 +1,22 @@
 # Brea Leak Pros: Status
 
-**Last updated:** 2026-12-21 (after Build 3A)
+**Last updated:** 2026-12-21 (after Build 3B)
 **Full step-by-step history:** [RECORD_REGISTER.md](RECORD_REGISTER.md)
 
 ## Previous step
-**Build 3A: locations hub + 4 Brea neighborhood pages** (commit 4eec4a8)
-- Downtown & West Brea (1,016 words, 97.1% unique), Brea Hills / Eagle Hills / Country Hills (1,074, 95.8%), Olinda Ranch / Blackstone / La Floresta (1,013, 95.5%), Carbon Canyon & Olinda Village (1,050, 96.4%)
-- Audit: 0 issues, including the new location-uniqueness check (rule: 60%+)
+**Build 3B: 5 nearby-city pages** (commit BUILD3B)
+- Fullerton (981 words, 93.3% unique), Yorba Linda (973, 95.0%), La Habra (960, 95.7%), Placentia (924, 92.7%), Diamond Bar (921, 92.8%)
+- Audit: 0 issues. **All 9 location pages are built; every service and location link resolves.**
 
 ## Current step
-Waiting for the go-ahead on **Build 3B**.
+Waiting for the go-ahead on **Build 4A**.
 
 ## Coming steps
 | Order | Step | Scope |
 |---|---|---|
-| 1 | **Build 3B** (next) | 5 nearby-city pages: Fullerton, Yorba Linda, La Habra, Placentia, Diamond Bar. Real zips, landmarks, housing ages, local water utility and leak risks for each |
-| 2 | Build 4A | Glossary (50+ terms, auto-links) + blog hub |
-| 3 | Build 4B+ | 10 blog posts in batches, per the Blog Post Criteria doc |
+| 1 | **Build 4A** (next) | Glossary (50+ leak detection and plumbing terms, A–Z, one anchor per term, DefinedTermSet schema, auto-links of up to 4 terms per page) + blog hub |
+| 2 | Build 4B | Blog posts 1–5, per the Blog Post Criteria doc |
+| 3 | Build 4C | Blog posts 6–10 |
 | 4 | Final audit | 0 broken links, 0 orphans, click depth ≤ 2, all checks clean |
 | 5 | Launch | Real phone swapped in, Cloudflare Pages (output dir `public`), Search Console, Bing, analytics |
 
@@ -25,7 +25,7 @@ Waiting for the go-ahead on **Build 3B**.
 |---|---|---|
 | Home + trust/legal + hubs | 11 | 12 (blog hub still to come) |
 | Service pages | 9 | 9 |
-| Location pages | 4 | 9 |
+| Location pages | 9 | 9 |
 | Glossary | 0 | 1 |
 | Blog posts | 0 | 10 |
 
@@ -38,6 +38,8 @@ Waiting for the go-ahead on **Build 3B**.
 
 **Build 3A** (4eec4a8): locations hub + 4 Brea neighborhood pages, each written from scratch with verified local facts (historic register homes and Union Oil worker housing downtown; Country Hills ridge roads and Eagle Hills; Olinda Oil Museum, Blackstone and La Floresta; Carbon Canyon Regional Park, Olinda village history and canyon wildfire evacuations). Pages run 1,013–1,074 words and are 95.5–97.1% unique.
 
+**Build 3B** (BUILD3B): Fullerton, Yorba Linda, La Habra, Placentia and Diamond Bar, each with its own water provider (City of Fullerton; YLWD / Golden State Water; City of La Habra; Golden State Water / YLWD; Walnut Valley WD), history and housing age, plus city-specific leak risks.
+
 ## Open items (owner)
 - Real phone number. Swap `PHONE_DISPLAY` and `PHONE_TEL` in `_src/common.py`; the placeholder is (800) 555-0199.
 - Owner name for the legal pages (they name the brand only until provided).
@@ -46,7 +48,7 @@ Waiting for the go-ahead on **Build 3B**.
 - Photos: illustrations only for now. Real job photos are parked until they exist.
 
 ## Known, expected gaps until later builds
-- Links to the location pages, the blog and the glossary return 404 until those builds ship. **Do not deploy publicly before Build 3B.**
+- Links to the blog and the glossary return 404 until Build 4 ships. Deploying a preview is fine now; **hold public launch until Build 4 and the final audit.**
 
 ## How to build and deploy
 - Build: `python3 _src/build.py` writes the site to `/public`. Audit: `python3 _src/audit.py`.
