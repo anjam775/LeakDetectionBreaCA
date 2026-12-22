@@ -4,7 +4,7 @@
 **Full step-by-step history:** [RECORD_REGISTER.md](RECORD_REGISTER.md)
 
 ## Previous step
-**Build 4A: glossary + blog hub** (commit BUILD4A)
+**Build 4A: glossary + blog hub** (commit a7d39fe)
 - Glossary: 61 terms, A–Z, anchors, DefinedTermSet schema; 67 automatic glossary links across service and location pages (max 4 per page)
 - Blog hub: 10 planned guides in 3 categories, Blog schema
 - Audit: 0 issues
@@ -40,7 +40,7 @@ Waiting for the go-ahead on **Build 4B**.
 
 **Build 3B** (78cd047): Fullerton, Yorba Linda, La Habra, Placentia and Diamond Bar, each with its own water provider (City of Fullerton; YLWD / Golden State Water; City of La Habra; Golden State Water / YLWD; Walnut Valley WD), history and housing age, plus city-specific leak risks.
 
-**Build 4A** (BUILD4A): glossary (61 terms, auto-links) and blog hub (3 categories, 10 guides planned).
+**Build 4A** (a7d39fe): glossary (61 terms, auto-links) and blog hub (3 categories, 10 guides planned).
 
 ## Open items (owner)
 - Real phone number. Swap `PHONE_DISPLAY` and `PHONE_TEL` in `_src/common.py`; the placeholder is (800) 555-0199.
