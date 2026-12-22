@@ -1,0 +1,31 @@
+# Brea Leak Pros: Record Register
+
+A running, dated log of every step taken on this site, oldest first. A new entry is added after each step or build, and the repo is pushed every time.
+
+**Site:** Brea Leak Pros, leakdetectionbreaca.us
+**Repo:** github.com/anjam775/LeakDetectionBreaCA
+**Rules followed:** "Local Service Site SEO Criteria & AI Prompt" and "Blog Post Criteria & SEO Writing Prompt" (Claude docs)
+
+| # | Date | Step | What was done | Files | Commit | Data used |
+|---|---|---|---|---|---|---|
+| 1 | 2026-12-21 | Nano-niche shortlist | Pulled the approved Emergency Plumbing nano-niche keywords (offer key `plumbing`) from the nano-niche tool | – | – | Nano-niche tool |
+| 2 | 2026-12-21 | City and niche selection | Pulled plumbing top payouts by ZIP from the coverage tool. Shortlisted 30K–60K-population cities (Brea $118.13 at ZIP 92821, Fountain Valley $115.50). Checked populations in Census QuickFacts. Compared niche demand in Semrush. **Picked leak detection + slab leaks in Brea, CA** ("leak detection brea" 720/mo, KD 8) | – | – | Coverage tool; Census; Semrush 300 units |
+| 3 | 2026-12-21 | Intake | Owner confirmed: LeadSmart routing (referral voice), brand Brea Leak Pros, domain leakdetectionbreaca.us, placeholder phone, no years in business, no 24/7, service-area business, repo anjam775/LeakDetectionBreaCA | – | – | Owner |
+| 4 | 2026-12-21 | Research | Semrush keyword research (money, location, sub-service, question keywords); SERP top 10 for "leak detection brea" and "slab leak brea"; 5 competitor pages reviewed; Brea neighborhoods, zips, housing ages and water supply researched | – | – | Semrush 1,540 units; web sources |
+| 5 | 2026-12-21 | Site plan | Wrote the plan: 9 services, 9 locations, blog map, keyword map, competitor gaps, word-count targets | PLAN.md, STATUS.md | e2a1796 | – |
+| 6 | 2026-12-21 | Plan approval | Owner approved the sitemap and a home-page length of 2,000–2,400 words. Defaults applied for unconfirmed items: no social icons, no form, no email, brand-only legal pages | – | – | Owner |
+| 7 | 2026-12-21 | Legal research | Verified CA Penal Code § 632 / § 632.7 (all-party recording consent), Civil Code § 1798.82 (30-day breach notice from Jan 1, 2026; AG notice within 15 days if more than 500 residents), CCPA thresholds, CSLB C-36 and the $1,000 license rule, EPA WaterSense leak figures, City of Brea meter responsibility | – | – | Web sources |
+| 8 | 2026-12-21 | Build 1 | Home (2,388 words), services hub, About, Contact, Disclaimer, Editorial policy, Privacy, Terms, Accessibility, 404; schema; robots, sitemap, _headers, _redirects, manifest, icons, social image; build and audit scripts | _src/*, public/* | 30a0a54 | – |
+| 9 | 2026-12-21 | Build 1 audit | 0 issues: banned wording, first person, "licensed" rule, H1/headings, JSON-LD, title/meta length and uniqueness, contrast (lowest 4.82:1), no overflow at 360/768/1280 px, no console errors | – | 30a0a54 | – |
+| 10 | 2026-12-21 | Build 2A research | Semrush top 10 for "slab leak detection brea" and "slab leak repair brea". No data for "water line repair brea" or "water leak detection brea", so those pages were benchmarked against the "leak detection brea" SERP. Reviewed scalplumbing.com (about 2,000–2,300 words) and pacrooter.com (about 550 words). 2 pages skipped (needed fetch approval) | – | – | Semrush 780 units (by balance) |
+| 11 | 2026-12-21 | Build 2A | Service pages: Slab Leak Detection (2,082 words), Slab Leak Repair (2,093), Hidden Water Leak Detection (2,004), High Water Bill Leak Detection (2,026), Water Line Leak Repair (1,953) | _src/services_*.py, public/services/* | 8968449 | – |
+| 12 | 2026-12-21 | Build 2A audit | Added a site-wide duplicate-paragraph check (14+ words). Fixed a repeated licensing paragraph and estimate line by writing unique text per page. FAQs capped at 7, with extras moved into the body. Result: 0 issues | _src/audit.py | 8968449 | – |
+| 13 | 2026-12-21 | Records | Created this Record Register and restructured STATUS.md (previous / current / coming). Both are now updated and pushed after every step | RECORD_REGISTER.md, STATUS.md | see git log | – |
+
+## Semrush API usage
+| Step | Units |
+|---|---|
+| City and niche selection | 300 |
+| Research and plan | 1,540 |
+| Build 2A benchmark | 780 (balance fell 48,160 → 47,380; includes the two no-data calls) |
+| **Total** | **2,620** (47,380 left after Build 2A) |
