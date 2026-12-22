@@ -14,7 +14,7 @@
 | In-text inbound links (services, locations, posts) | 3+ on every page |
 | Anchor variety (posts) | 2+ phrases on every post; 0 generic anchors |
 | Schema | All valid; no dangling @ids; no ratings, address, geo or hours |
-| Size budgets | Largest HTML 50 KB; JS 0.2 KB; all images < 200 KB |
+| Size budgets | Largest HTML 55 KB (limit 100); JS 0.2 KB; all images < 200 KB |
 | Browser | 360 / 768 / 1280 px: no overflow, 0 console errors, CLS 0, LCP < 100 ms (local) |
 | Sitemap / robots | Matches all 40 indexable pages; Sitemap line present |
 
