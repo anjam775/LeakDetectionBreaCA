@@ -69,6 +69,11 @@ def main():
                 inbound_text[t].add(u)
                 anchors_to[t].add(re.sub(r"<[^>]+>", "", txt).strip().lower())
 
+    # ---- external link hygiene
+    for u, h in pages.items():
+        for tag in re.findall(r'<a\b[^>]*href="https?://[^"]+"[^>]*>', main_html(h)):
+            if 'rel="noopener"' not in tag:
+                issues.append(f"{u}: external link without rel=noopener")
     # ---- click depth (BFS from home), orphans
     depth = {"/": 0}
     q = deque(["/"])

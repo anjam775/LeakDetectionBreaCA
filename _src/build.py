@@ -15,6 +15,7 @@ import assets  # noqa: E402
 import services_render  # noqa: E402
 import locations  # noqa: E402
 import glossary  # noqa: E402
+import extlinks  # noqa: E402
 import blog_hub  # noqa: E402
 import blog_render  # noqa: E402
 from posts_a import POSTS_A  # noqa: E402
@@ -68,6 +69,11 @@ def main():
         for ext, data in blog_render.feature_images(p).items():
             write(f"assets/blog/{p['slug']}.{ext}", data, "wb")
         print(f"post {p['slug']}: {wc} words")
+    ext_total = 0
+    for d in posts + linkable + [home]:
+        d["h_body"], n = extlinks.extlink(d["h_body"])
+        ext_total += n
+    print(f"external in-text links: {ext_total}")
     for d in posts + [home] + [fn() for fn in pages_support.ALL] + linkable + [locations.hub(), glossary.page(), blog_hub.page()]:
         write(out_path(d["url"]), page(**d))
         if d.get("robots", "index,follow").startswith("index"):

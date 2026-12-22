@@ -1,6 +1,6 @@
 # Brea Leak Pros: Status
 
-**Last updated:** 2026-12-21 (after the final audit)
+**Last updated:** 2026-12-22 (after adding contextual external links)
 **Full step-by-step history:** [RECORD_REGISTER.md](RECORD_REGISTER.md)
 
 ## Previous step
@@ -17,6 +17,10 @@
 | Size budgets | Largest HTML 55 KB (limit 100); JS 0.2 KB; all images < 200 KB |
 | Browser | 360 / 768 / 1280 px: no overflow, 0 console errors, CLS 0, LCP < 100 ms (local) |
 | Sitemap / robots | Matches all 40 indexable pages; Sitemap line present |
+| In-text links | 302 internal + 94 glossary + 60 external (added 2026-12-22) |
+
+## Latest update
+**Contextual external links** (commit EXTL): 60 in-text links from cited organizations and sources to their exact source pages (max 5 per page, new tab, rel="noopener"); every content page has at least one. Internal contextual links: 302 in-text + 94 glossary. Both audits: 0 issues.
 
 ## Current step
 **Ready for launch prep.** The site is complete; waiting on the owner items below.
