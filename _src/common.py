@@ -319,3 +319,18 @@ def faq_html(faqs, heading):
 def cta_box(text, sub=""):
     sub_html = f"<p>{sub}</p>" if sub else ""
     return f'<aside class="cta"><p class="cta-h">{text}</p>{sub_html}{tel_link()}</aside>'
+
+BLOG = {
+    "what-is-a-slab-leak": "What is a slab leak? Signs Brea homeowners notice first",
+    "slab-leak-insurance-california": "Is a slab leak covered by homeowners insurance in California?",
+    "slab-leak-repair-cost-factors": "What affects slab leak repair cost",
+    "how-to-check-water-meter-for-leak": "How to check your water meter for a leak",
+    "reroute-vs-epoxy-vs-repipe": "Reroute, epoxy lining or repipe: choosing a slab leak fix",
+    "copper-pinhole-leaks-orange-county": "Why copper pipes get pinhole leaks in Orange County",
+    "how-leak-detection-works": "How professional leak detection works: acoustic, thermal and tracer gas",
+    "hot-water-slab-leak-signs": "Hot water slab leak warning signs",
+    "pool-losing-water-evaporation-or-leak": "Pool losing water: evaporation or a leak?",
+    "find-sprinkler-line-leak": "How to find a sprinkler line leak",
+}
+SVC_NAME = {s: n for s, n, _ in SERVICES}
+LOC_NAME = {s: n for s, n, _ in LOCATIONS}

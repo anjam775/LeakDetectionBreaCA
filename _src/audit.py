@@ -90,6 +90,11 @@ def fk(text):
     return 0.39 * len(words) / sents + 11.8 * syl / len(words) - 15.59
 
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import SERVICES  # noqa: E402
+CARD_DESCS = {d for _, _, d in SERVICES}
+
+
 def main():
     files = []
     for dp, _, fs in os.walk(ROOT):
@@ -144,6 +149,20 @@ def main():
         titles.setdefault(t, []).append(rel)
         metas.setdefault(d, []).append(rel)
         print(f"{rel:28} words={words:5}  FK={fk(main):4.1f}  title={len(t):2}  meta={len(d):3}")
+    # duplicate paragraphs (14+ words) across pages, main content only
+    import glob
+    seen = {}
+    for f in sorted(files):
+        rel = "/" + os.path.relpath(f, ROOT).replace("index.html", "")
+        h = open(f, encoding="utf-8").read()
+        m = re.search(r"<main[^>]*>(.*)</main>", h, re.S)
+        for para in re.findall(r"<p(?:\s[^>]*)?>(.*?)</p>", m.group(1) if m else "", re.S):
+            t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", para)).strip()
+            if len(t.split()) >= 14 and not t.startswith("Last reviewed") and t not in CARD_DESCS:
+                seen.setdefault(t, set()).add(rel)
+    for t, pages in seen.items():
+        if len(pages) > 1:
+            issues.append(f"duplicate paragraph on {sorted(pages)}: {t[:70]}…")
     for k, v in list(titles.items()) + list(metas.items()):
         if len(v) > 1:
             issues.append(f"duplicate title/meta on {v}")

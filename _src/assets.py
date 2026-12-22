@@ -46,6 +46,12 @@ footer.site ul{list-style:none;padding:0;margin:0}footer.site li{margin:0 0 6px}
 .logo.light{color:#fff}.ftel{font-size:1.2rem;font-weight:800}
 .disclosure{border-top:1px solid #2c4a51;margin-top:26px;padding-top:14px;font-size:.86rem;color:#c3d6d2}
 .mcall{display:none}
+.hero.sm{padding:32px 0 26px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.pills{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.pills a{display:inline-block;border:1px solid #d6e2e0;border-radius:999px;padding:7px 14px;text-decoration:none;font-weight:600}
+.pills a:hover{border-color:#0b4f5c}
+.localnote{background:#fbf3ec;border-left:5px solid #a85a24;padding:14px 16px;border-radius:8px}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #a85a24;outline-offset:2px}
 @media (max-width:960px){
  .fgrid{grid-template-columns:1fr 1fr}
@@ -54,6 +60,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #a8
  .btn.block{display:flex;justify-content:center;width:100%}
 }
 @media (max-width:560px){.fgrid{grid-template-columns:1fr}}
+@media (max-width:760px){.two{grid-template-columns:1fr}}
 """
 
 SITE_JS = """(function(){var b=document.querySelector('.menu-toggle'),n=document.getElementById('mainnav');
