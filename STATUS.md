@@ -4,7 +4,7 @@
 **Full step-by-step history:** [RECORD_REGISTER.md](RECORD_REGISTER.md)
 
 ## Previous step
-**Build 4C: blog posts 6–10** (commit BUILD4C)
+**Build 4C: blog posts 6–10** (commit fa3bb41)
 - How Does Leak Detection Work? (2,177 words), How to Check Your Water Meter for a Leak (1,364), What Causes Pinhole Leaks in Copper Pipes? (1,242), Pool Losing Water? (1,170), Sprinkler Line Leak (1,185)
 - Audit: 0 issues. **Every page in the plan is built and every internal link resolves.**
 
@@ -42,7 +42,7 @@ Waiting for the go-ahead on the **final audit**.
 
 **Build 4B** (5b82d71): 5 slab-leak posts per the Blog Post Criteria doc, each with a SERP brief, branded featured image, short answer, money-page link, Brea section, FAQs, sources and full article schema.
 
-**Build 4C** (BUILD4C): 5 posts on finding leaks, copper pinholes, pools and sprinklers, completing the 10-post blog map.
+**Build 4C** (fa3bb41): 5 posts on finding leaks, copper pinholes, pools and sprinklers, completing the 10-post blog map.
 
 ## Open items (owner)
 - Real phone number. Swap `PHONE_DISPLAY` and `PHONE_TEL` in `_src/common.py`; the placeholder is (800) 555-0199.
