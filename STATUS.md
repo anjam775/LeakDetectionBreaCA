@@ -4,7 +4,7 @@
 **Full step-by-step history:** [RECORD_REGISTER.md](RECORD_REGISTER.md)
 
 ## Previous step
-**Build 2B: 4 service pages** (commit BUILD2B)
+**Build 2B: 4 service pages** (commit 27c93c7)
 - Repiping & Pinhole Leak Repair (2,001 words), Pool & Spa Leak Detection (1,995), Irrigation Leak Detection (1,905), Sewer Line Leak Detection (1,924)
 - Semrush had no data for any of the four Brea keywords, so they were benchmarked against the "leak detection brea" SERP (criteria rule)
 - Audit: 0 issues. **All 9 service pages are now built.**
@@ -36,7 +36,7 @@ Waiting for the go-ahead on **Build 3A**.
 
 **Build 2A** (8968449): benchmarked against the Semrush top 10 for "slab leak detection brea" and "slab leak repair brea"; the no-data keywords were benchmarked against "leak detection brea". Gaps covered: named tools, direct access vs reroute vs epoxy vs repipe, PEX vs copper, hot vs cold slab leaks, supply vs drain leaks, pressure regulators, trenchless, 811, City of Brea meter responsibility, CSLB C-36 and the $1,000 rule, HOA leaks, insurance documentation. Each page: quick answer, included list, table, process, gap sections, cost factors (no prices), DIY vs pro, CA/Brea rules, local note, 7 FAQs, sources, related services, area pills, guides.
 
-**Build 2B** (BUILD2B): repiping (PEX vs Type L copper, Type M copper, galvanized, whole vs partial, permits, water heater and recirculation), pool and spa (bucket test, suction vs return lines, autofill, dye and pressure tests, C-53), irrigation (mainline vs lateral, valves, backflow testing, drip, slopes, WaterSense controllers, C-27), sewer (camera and sonde, cast iron/clay/ABS/PVC, CIPP lining, pipe bursting, hydrostatic test, lateral ownership, hydro jetting, backups).
+**Build 2B** (27c93c7): repiping (PEX vs Type L copper, Type M copper, galvanized, whole vs partial, permits, water heater and recirculation), pool and spa (bucket test, suction vs return lines, autofill, dye and pressure tests, C-53), irrigation (mainline vs lateral, valves, backflow testing, drip, slopes, WaterSense controllers, C-27), sewer (camera and sonde, cast iron/clay/ABS/PVC, CIPP lining, pipe bursting, hydrostatic test, lateral ownership, hydro jetting, backups).
 
 ## Open items (owner)
 - Real phone number. Swap `PHONE_DISPLAY` and `PHONE_TEL` in `_src/common.py`; the placeholder is (800) 555-0199.
