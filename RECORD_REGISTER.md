@@ -21,6 +21,9 @@ A running, dated log of every step taken on this site, oldest first. A new entry
 | 11 | 2026-12-21 | Build 2A | Service pages: Slab Leak Detection (2,082 words), Slab Leak Repair (2,093), Hidden Water Leak Detection (2,004), High Water Bill Leak Detection (2,026), Water Line Leak Repair (1,953) | _src/services_*.py, public/services/* | 8968449 | – |
 | 12 | 2026-12-21 | Build 2A audit | Added a site-wide duplicate-paragraph check (14+ words). Fixed a repeated licensing paragraph and estimate line by writing unique text per page. FAQs capped at 7, with extras moved into the body. Result: 0 issues | _src/audit.py | 8968449 | – |
 | 13 | 2026-12-21 | Records | Created this Record Register and restructured STATUS.md (previous / current / coming). Both are now updated and pushed after every step | RECORD_REGISTER.md, STATUS.md | 4813e9d + follow-up | – |
+| 14 | 2026-12-21 | Build 2B research | Semrush top 10 requested for "repipe brea", "pool leak detection brea", "irrigation leak detection brea" and "sewer line repair brea". Semrush had no data for all four, so all four pages were benchmarked against the "leak detection brea" SERP (strongest page scalplumbing.com, about 2,000–2,300 words) | – | – | Semrush 4 no-data calls (no usage reported) |
+| 15 | 2026-12-21 | Build 2B | Service pages: Repiping & Pinhole Leak Repair (2,001 words), Pool & Spa Leak Detection (1,995), Irrigation Leak Detection (1,905), Sewer Line Leak Detection (1,924). Each page: quick answer (51–55 words), included list, table, process, 9–10 gap sections, cost factors, DIY vs pro, CA/Brea rules (C-36, C-53, C-27, permits, backflow testing, sewer lateral ownership), local note, 7 FAQs, sources, related services, area pills, guides | _src/services_b.py, _src/services_b_extra.py, public/services/* | BUILD2B | – |
+| 16 | 2026-12-21 | Build 2B audit | 0 issues: banned wording, first person, licensing rule, headings, JSON-LD, titles/metas, duplicate paragraphs; no overflow at 360/768/1280 px; no console errors. All 9 service pages now built (1,905–2,085 words) | – | BUILD2B | – |
 
 ## Semrush API usage
 | Step | Units |
@@ -28,4 +31,5 @@ A running, dated log of every step taken on this site, oldest first. A new entry
 | City and niche selection | 300 |
 | Research and plan | 1,540 |
 | Build 2A benchmark | 780 (balance fell 48,160 → 47,380; includes the two no-data calls) |
-| **Total** | **2,620** (47,380 left after Build 2A) |
+| Build 2B benchmark | 0 reported (4 no-data responses) |
+| **Total** | **2,620** (47,380 left after Build 2A; no new usage reported in Build 2B) |

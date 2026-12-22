@@ -15,6 +15,10 @@ import assets  # noqa: E402
 import services_render  # noqa: E402
 from services_a import SERVICES_A  # noqa: E402
 from services_a_extra import EXTRA  # noqa: E402
+from services_b import SERVICES_B  # noqa: E402
+from services_b_extra import EXTRA_B  # noqa: E402
+for _s in SERVICES_B:
+    _s['gaps'] = _s['gaps'] + EXTRA_B.get(_s['slug'], [])
 for _s in SERVICES_A:
     _e = EXTRA.get(_s['slug'], {})
     _s['gaps'] = _s['gaps'] + _e.get('gaps', [])
@@ -42,7 +46,7 @@ def main():
 
     home = dict(url=pages_home.URL, title=pages_home.TITLE, description=pages_home.DESC,
                 h_body=pages_home.body(), schema_nodes=pages_home.schema(), trail=None)
-    for d in [home] + [fn() for fn in pages_support.ALL] + [services_render.render(x) for x in SERVICES_A]:
+    for d in [home] + [fn() for fn in pages_support.ALL] + [services_render.render(x) for x in SERVICES_A + SERVICES_B]:
         write(out_path(d["url"]), page(**d))
         if d.get("robots", "index,follow").startswith("index"):
             built.append(d["url"])
