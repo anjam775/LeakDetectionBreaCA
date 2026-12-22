@@ -4,7 +4,7 @@
 **Full step-by-step history:** [RECORD_REGISTER.md](RECORD_REGISTER.md)
 
 ## Previous step
-**Final audit** (commit FINALA): **0 issues.** Fixed one under-linked post and a layout-shift problem (CSS now inlined; CLS 0 on every page).
+**Final audit** (commit 9b1c5f2): **0 issues.** Fixed one under-linked post and a layout-shift problem (CSS now inlined; CLS 0 on every page).
 
 | Check | Result |
 |---|---|
