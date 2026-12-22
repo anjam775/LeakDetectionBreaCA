@@ -163,6 +163,25 @@ def main():
     for t, pages in seen.items():
         if len(pages) > 1:
             issues.append(f"duplicate paragraph on {sorted(pages)}: {t[:70]}…")
+    # location uniqueness: 5-word shingles, main content minus shared auto sections
+    def shingles(f):
+        h = open(f, encoding="utf-8").read()
+        m = re.search(r"<main[^>]*>(.*)</main>", h, re.S).group(1)
+        m = m.split("<h2>Leak detection services in")[0]
+        t = re.findall(r"[a-z0-9']+", re.sub(r"<[^>]+>", " ", m).lower())
+        return {" ".join(t[i:i+5]) for i in range(len(t) - 4)}
+    locs = [f for f in files if "/locations/" in f and not f.endswith("locations/index.html")]
+    sh = {f: shingles(f) for f in locs}
+    for a in locs:
+        worst = 0
+        for b in locs:
+            if a != b and sh[a]:
+                worst = max(worst, len(sh[a] & sh[b]) / len(sh[a]))
+        uniq = 100 * (1 - worst)
+        rel = "/" + os.path.relpath(a, ROOT).replace("index.html", "")
+        print(f"UNIQUE {rel:52} {uniq:5.1f}%")
+        if uniq < 60:
+            issues.append(f"{rel}: only {uniq:.1f}% unique vs other location pages")
     for k, v in list(titles.items()) + list(metas.items()):
         if len(v) > 1:
             issues.append(f"duplicate title/meta on {v}")
