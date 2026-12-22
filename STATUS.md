@@ -4,7 +4,7 @@
 **Full step-by-step history:** [RECORD_REGISTER.md](RECORD_REGISTER.md)
 
 ## Previous step
-**Build 4B: blog posts 1–5** (commit BUILD4B)
+**Build 4B: blog posts 1–5** (commit 5b82d71)
 - What Is a Slab Leak? (2,205 words), Hot Water Slab Leak (1,290), Slab Leak Insurance in California (1,279), Slab Leak Repair Cost (1,445), Slab Leak Repair Options (1,332)
 - Source-driven corrections applied site-wide (EPA figure, Brea's two water suppliers, City's free leak detection)
 - Audit: 0 issues
@@ -41,7 +41,7 @@ Waiting for the go-ahead on **Build 4C**.
 
 **Build 4A** (a7d39fe): glossary (61 terms, auto-links) and blog hub (3 categories, 10 guides planned).
 
-**Build 4B** (BUILD4B): 5 slab-leak posts per the Blog Post Criteria doc, each with a SERP brief, branded featured image, short answer, money-page link, Brea section, FAQs, sources and full article schema.
+**Build 4B** (5b82d71): 5 slab-leak posts per the Blog Post Criteria doc, each with a SERP brief, branded featured image, short answer, money-page link, Brea section, FAQs, sources and full article schema.
 
 ## Open items (owner)
 - Real phone number. Swap `PHONE_DISPLAY` and `PHONE_TEL` in `_src/common.py`; the placeholder is (800) 555-0199.
