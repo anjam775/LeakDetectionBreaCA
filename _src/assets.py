@@ -47,6 +47,11 @@ footer.site ul{list-style:none;padding:0;margin:0}footer.site li{margin:0 0 6px}
 .disclosure{border-top:1px solid #2c4a51;margin-top:26px;padding-top:14px;font-size:.86rem;color:#c3d6d2}
 .mcall{display:none}
 .hero.sm{padding:32px 0 26px}
+.az{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0;position:sticky;top:66px;background:#fff;padding:8px 0;z-index:5}
+.az a{display:inline-block;min-width:34px;text-align:center;padding:6px 8px;border:1px solid #d6e2e0;border-radius:8px;text-decoration:none;font-weight:700}
+dl.gloss dt{font-weight:800;color:#083a44;margin-top:18px;scroll-margin-top:130px}
+dl.gloss dd{margin:4px 0 0 0}
+a.gl{text-decoration-style:dotted}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .pills{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .pills a{display:inline-block;border:1px solid #d6e2e0;border-radius:999px;padding:7px 14px;text-decoration:none;font-weight:600}

@@ -14,6 +14,8 @@ import pages_support  # noqa: E402
 import assets  # noqa: E402
 import services_render  # noqa: E402
 import locations  # noqa: E402
+import glossary  # noqa: E402
+import blog_hub  # noqa: E402
 from locations_a import LOCATIONS_A  # noqa: E402
 from locations_b import LOCATIONS_B  # noqa: E402
 from services_a import SERVICES_A  # noqa: E402
@@ -49,7 +51,12 @@ def main():
 
     home = dict(url=pages_home.URL, title=pages_home.TITLE, description=pages_home.DESC,
                 h_body=pages_home.body(), schema_nodes=pages_home.schema(), trail=None)
-    for d in [home] + [fn() for fn in pages_support.ALL] + [services_render.render(x) for x in SERVICES_A + SERVICES_B] + [locations.hub()] + [locations.render(x) for x in LOCATIONS_A + LOCATIONS_B]:
+    linkable = [services_render.render(x) for x in SERVICES_A + SERVICES_B] + [locations.render(x) for x in LOCATIONS_A + LOCATIONS_B]
+    total_links = 0
+    for d in linkable:
+        d["h_body"], n = glossary.autolink(d["h_body"])
+        total_links += n
+    for d in [home] + [fn() for fn in pages_support.ALL] + linkable + [locations.hub(), glossary.page(), blog_hub.page()]:
         write(out_path(d["url"]), page(**d))
         if d.get("robots", "index,follow").startswith("index"):
             built.append(d["url"])
@@ -58,12 +65,12 @@ def main():
     prio = {"/": "1.0", "/services/": "0.8"}
     prio.update({u: "0.9" for u in []})
     urls = "".join(
-        f"<url><loc>{DOMAIN}{u}</loc><lastmod>{LAST_REVIEWED_ISO}</lastmod><priority>{prio.get(u, '0.9' if u.startswith('/services/') and u != '/services/' else ('0.8' if u.startswith('/locations/') else '0.3'))}</priority></url>"
+        f"<url><loc>{DOMAIN}{u}</loc><lastmod>{LAST_REVIEWED_ISO}</lastmod><priority>{prio.get(u, '0.9' if u.startswith('/services/') and u != '/services/' else ('0.8' if u.startswith('/locations/') else ('0.6' if u == '/glossary/' else ('0.7' if u.startswith('/blog/') else '0.3'))))}</priority></url>"
         for u in built)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n")
     assets.write_all(write)
-    print(f"Built {len(built)} indexable pages + 404 into {OUT}")
+    print(f"Built {len(built)} indexable pages + 404 into {OUT}; glossary auto-links: {total_links}")
 
 
 if __name__ == "__main__":
