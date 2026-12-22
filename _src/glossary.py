@@ -126,7 +126,7 @@ def autolink(html, max_links=4):
     def link_para(m):
         nonlocal count
         open_tag, inner, close = m.group(1), m.group(2), m.group(3)
-        if count >= max_links:
+        if count >= max_links or re.search(r'class="(answer|byline|scope|reviewed|doc)"', open_tag):
             return m.group(0)
         # split into text and tags; skip text inside <a>
         parts = re.split(r"(<[^>]+>)", inner)

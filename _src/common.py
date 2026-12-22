@@ -181,7 +181,7 @@ def footer_html():
 
 
 def page(*, url, title, description, h_body, schema_nodes, trail=None, robots="index,follow",
-         og_type="website"):
+         og_type="website", og_image=None, extra_head=""):
     """Return a complete HTML document."""
     canonical = DOMAIN + url
     graph = [n for n in schema_nodes if n]
@@ -205,12 +205,13 @@ def page(*, url, title, description, h_body, schema_nodes, trail=None, robots="i
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{canonical}">
-<meta property="og:image" content="{DOMAIN}/assets/og-image.png">
+<meta property="og:image" content="{og_image or DOMAIN + '/assets/og-image.png'}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(description)}">
-<meta name="twitter:image" content="{DOMAIN}/assets/og-image.png">
+<meta name="twitter:image" content="{og_image or DOMAIN + '/assets/og-image.png'}">
+{extra_head}
 <meta name="theme-color" content="#0b4f5c">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
@@ -323,9 +324,9 @@ def cta_box(text, sub=""):
 BLOG = {
     "what-is-a-slab-leak": "What is a slab leak? Signs Brea homeowners notice first",
     "slab-leak-insurance-california": "Is a slab leak covered by homeowners insurance in California?",
-    "slab-leak-repair-cost-factors": "What affects slab leak repair cost",
+    "slab-leak-repair-cost": "Slab leak repair cost: what drives the price",
     "how-to-check-water-meter-for-leak": "How to check your water meter for a leak",
-    "reroute-vs-epoxy-vs-repipe": "Reroute, epoxy lining or repipe: choosing a slab leak fix",
+    "slab-leak-repair-options": "Slab leak repair options: reroute, epoxy lining or repipe",
     "copper-pinhole-leaks-orange-county": "Why copper pipes get pinhole leaks in Orange County",
     "how-leak-detection-works": "How professional leak detection works: acoustic, thermal and tracer gas",
     "hot-water-slab-leak-signs": "Hot water slab leak warning signs",

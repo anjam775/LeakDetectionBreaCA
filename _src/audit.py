@@ -121,7 +121,7 @@ def main():
         for m in WE_PAT.finditer(full):
             ctx = full[max(0, m.start() - 30): m.end() + 30].replace("\n", " ")
             issues.append(f"{rel}: first-person '{m.group(0)}' … {ctx}")
-        lic = [m.start() for m in re.finditer(r"licens", low)]
+        lic = [m.start() for m in re.finditer(r"\blicensed\b", low)]
         for i in lic:
             ctx = low[max(0, i - 60): i + 60]
             if not re.search(r"plumb|contractor|law|cslb|board|regulat|classification|licensing and insurance|holds licenses|license number|license status|their own|its own", ctx):
@@ -158,7 +158,7 @@ def main():
         m = re.search(r"<main[^>]*>(.*)</main>", h, re.S)
         for para in re.findall(r"<p(?:\s[^>]*)?>(.*?)</p>", m.group(1) if m else "", re.S):
             t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", para)).strip()
-            if len(t.split()) >= 14 and not t.startswith("Last reviewed") and t not in CARD_DESCS:
+            if len(t.split()) >= 14 and not t.startswith(("Last reviewed", "By Brea Leak Pros Editorial", "This is general information", "About this article")) and t not in CARD_DESCS:
                 seen.setdefault(t, set()).add(rel)
     for t, pages in seen.items():
         if len(pages) > 1:

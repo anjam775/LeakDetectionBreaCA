@@ -126,7 +126,7 @@ def body():
 <h3>Slab-on-grade construction</h3>
 <p>Many single-family homes in Brea, as across Southern California, sit on concrete slabs, with water lines running under or through the slab. When a pipe fails there, water may travel a long way before it shows up as a damp floor, a crack or a warm spot. Finding the exact spot matters. It decides whether the fix is one small opening, a reroute through the attic or walls, or a broader repipe. Learn more about <a href="/services/slab-leak-repair/">slab leak repair options</a>.</p>
 <h3>Hard water and older copper</h3>
-<p>Brea buys much of its water from the Metropolitan Water District of Southern California, imported from the Colorado River and Northern California. That water is classified as hard. Over decades, minerals, water chemistry, high pressure and age all wear on copper pipe. That wear can show up as tiny pinhole leaks. Homes that keep springing pinhole leaks are usually candidates for <a href="/services/repiping/">repiping</a>.</p>
+<p>Brea buys water from two suppliers: the Metropolitan Water District of Southern California, which imports Colorado River and State Water Project supplies, and Cal Domestic Water Company, which pumps from San Gabriel Valley wells. The blended water is classified as hard. Over decades, minerals, water chemistry, high pressure and age all wear on copper pipe. That wear can show up as tiny pinhole leaks. Homes that keep springing pinhole leaks are usually candidates for <a href="/services/repiping/">repiping</a>.</p>
 <h3>Hillsides and soil movement</h3>
 <p>Brea Hills, Eagle Hills, Carbon Canyon and the north side of town sit on hillsides and canyon edges. Soil settling and expansion can stress pipes where they enter the house or run under driveways and yards. Long water service lines on large or sloped lots are a common place for underground leaks; see <a href="/services/water-line-leak-repair/">water line leak repair</a>.</p>
 <h3>Irrigation, pools and dry seasons</h3>
@@ -146,11 +146,11 @@ def body():
 <li>Soggy patches, sinkholes or unusually green strips in the yard</li>
 <li>A pool or spa that loses more water than evaporation explains</li>
 </ul>
-<p>The U.S. EPA estimates that the average home's leaks waste nearly 10,000 gallons of water a year. Many are small fixture leaks you can fix yourself, but leaks under a slab or underground usually need professional equipment to find.</p>
+<p>The U.S. EPA says the average household's leaks can waste more than 9,300 gallons of water a year. Many are small fixture leaks you can fix yourself, but leaks under a slab or underground usually need professional equipment to find.</p>
 
 <h2>Check your meter before you call</h2>
 <p>A simple meter test tells you a lot. Turn off every water fixture inside and outside, including the ice maker and the irrigation controller. Find your water meter, usually in a box near the curb. Look at the leak indicator, a small triangle or dial that spins when water flows. If it moves while everything is off, water is going somewhere. Write down the reading, wait 15 to 30 minutes without using water and check again. A change means a likely leak.</p>
-<p>The City of Brea says homeowners are responsible for leaks after the water meter and inside the house. City staff can also visit to help check for a leak. If the meter test shows a leak but you cannot find it, that is the point where <a href="/services/water-bill-leak-detection/">high water bill leak detection</a> helps.</p>
+<p>The City of Brea says homeowners are responsible for leaks after the water meter and inside the house. The City also offers free leak detection from its Water Division if you cannot find the leak. If the meter test shows a leak but you cannot find it, that is the point where <a href="/services/water-bill-leak-detection/">high water bill leak detection</a> helps.</p>
 
 <h2>What affects the cost of leak detection and repair</h2>
 <p>Every leak is different, so a fair price depends on what the provider finds. These are the factors that usually move the cost:</p>

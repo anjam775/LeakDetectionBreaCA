@@ -52,6 +52,12 @@ footer.site ul{list-style:none;padding:0;margin:0}footer.site li{margin:0 0 6px}
 dl.gloss dt{font-weight:800;color:#083a44;margin-top:18px;scroll-margin-top:130px}
 dl.gloss dd{margin:4px 0 0 0}
 a.gl{text-decoration-style:dotted}
+.post{max-width:820px}.post h1{margin-top:24px}
+.byline{color:#46565e;font-size:.95rem;margin:0 0 16px}
+.feat{width:100%;height:auto;border-radius:12px;display:block}
+.scope{font-size:.93rem;color:#46565e;font-style:italic}
+.author{background:#f1f6f5;border-radius:10px;padding:14px 16px;margin:24px 0;font-size:.95rem}
+.finalcta{font-size:1.08rem}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .pills{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .pills a{display:inline-block;border:1px solid #d6e2e0;border-radius:999px;padding:7px 14px;text-decoration:none;font-weight:600}
