@@ -4,7 +4,7 @@
 **Full step-by-step history:** [RECORD_REGISTER.md](RECORD_REGISTER.md)
 
 ## Previous step
-**Build 3B: 5 nearby-city pages** (commit BUILD3B)
+**Build 3B: 5 nearby-city pages** (commit 78cd047)
 - Fullerton (981 words, 93.3% unique), Yorba Linda (973, 95.0%), La Habra (960, 95.7%), Placentia (924, 92.7%), Diamond Bar (921, 92.8%)
 - Audit: 0 issues. **All 9 location pages are built; every service and location link resolves.**
 
@@ -38,7 +38,7 @@ Waiting for the go-ahead on **Build 4A**.
 
 **Build 3A** (4eec4a8): locations hub + 4 Brea neighborhood pages, each written from scratch with verified local facts (historic register homes and Union Oil worker housing downtown; Country Hills ridge roads and Eagle Hills; Olinda Oil Museum, Blackstone and La Floresta; Carbon Canyon Regional Park, Olinda village history and canyon wildfire evacuations). Pages run 1,013–1,074 words and are 95.5–97.1% unique.
 
-**Build 3B** (BUILD3B): Fullerton, Yorba Linda, La Habra, Placentia and Diamond Bar, each with its own water provider (City of Fullerton; YLWD / Golden State Water; City of La Habra; Golden State Water / YLWD; Walnut Valley WD), history and housing age, plus city-specific leak risks.
+**Build 3B** (78cd047): Fullerton, Yorba Linda, La Habra, Placentia and Diamond Bar, each with its own water provider (City of Fullerton; YLWD / Golden State Water; City of La Habra; Golden State Water / YLWD; Walnut Valley WD), history and housing age, plus city-specific leak risks.
 
 ## Open items (owner)
 - Real phone number. Swap `PHONE_DISPLAY` and `PHONE_TEL` in `_src/common.py`; the placeholder is (800) 555-0199.
