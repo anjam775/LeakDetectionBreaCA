@@ -20,7 +20,7 @@
 | In-text links | 302 internal + 94 glossary + 60 external (added 2026-12-22) |
 
 ## Latest update
-**Contextual external links** (commit EXTL): 60 in-text links from cited organizations and sources to their exact source pages (max 5 per page, new tab, rel="noopener"); every content page has at least one. Internal contextual links: 302 in-text + 94 glossary. Both audits: 0 issues.
+**Contextual external links** (commit f168bdf): 60 in-text links from cited organizations and sources to their exact source pages (max 5 per page, new tab, rel="noopener"); every content page has at least one. Internal contextual links: 302 in-text + 94 glossary. Both audits: 0 issues.
 
 ## Current step
 **Ready for launch prep.** The site is complete; waiting on the owner items below.
