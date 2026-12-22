@@ -4,7 +4,7 @@
 **Full step-by-step history:** [RECORD_REGISTER.md](RECORD_REGISTER.md)
 
 ## Previous step
-**Build 3A: locations hub + 4 Brea neighborhood pages** (commit BUILD3A)
+**Build 3A: locations hub + 4 Brea neighborhood pages** (commit 4eec4a8)
 - Downtown & West Brea (1,014 words, 97.1% unique), Brea Hills / Eagle Hills / Country Hills (1,069, 95.8%), Olinda Ranch / Blackstone / La Floresta (1,006, 95.5%), Carbon Canyon & Olinda Village (1,042, 96.4%)
 - Audit: 0 issues, including the new location-uniqueness check (rule: 60%+)
 
@@ -36,7 +36,7 @@ Waiting for the go-ahead on **Build 3B**.
 
 **Build 2B** (27c93c7): repiping (PEX vs Type L copper, Type M copper, galvanized, whole vs partial, permits, water heater and recirculation), pool and spa (bucket test, suction vs return lines, autofill, dye and pressure tests, C-53), irrigation (mainline vs lateral, valves, backflow testing, drip, slopes, WaterSense controllers, C-27), sewer (camera and sonde, cast iron/clay/ABS/PVC, CIPP lining, pipe bursting, hydrostatic test, lateral ownership, hydro jetting, backups).
 
-**Build 3A** (BUILD3A): locations hub + 4 Brea neighborhood pages, each written from scratch with verified local facts (historic register homes and Union Oil worker housing downtown; Country Hills ridge roads and Eagle Hills; Olinda Oil Museum, Blackstone and La Floresta; Carbon Canyon Regional Park, Olinda village history and canyon wildfire evacuations). Pages run 1,006–1,069 words and are 95.5–97.1% unique.
+**Build 3A** (4eec4a8): locations hub + 4 Brea neighborhood pages, each written from scratch with verified local facts (historic register homes and Union Oil worker housing downtown; Country Hills ridge roads and Eagle Hills; Olinda Oil Museum, Blackstone and La Floresta; Carbon Canyon Regional Park, Olinda village history and canyon wildfire evacuations). Pages run 1,006–1,069 words and are 95.5–97.1% unique.
 
 ## Open items (owner)
 - Real phone number. Swap `PHONE_DISPLAY` and `PHONE_TEL` in `_src/common.py`; the placeholder is (800) 555-0199.
